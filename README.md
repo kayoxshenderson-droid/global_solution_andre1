@@ -112,3 +112,7 @@ Rm: 570706
 
 - **Repositório GitHub:**: https://github.com/kayoxshenderson-droid/global_solution_andre1.git
 - **Vídeo YouTube:** https://www.youtube.com/watch?v=ymYRrxJ7C0M
+
+## Licença
+
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
